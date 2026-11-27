@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+node_modules/
+
+.env
+src/.env
+src/data/
+old/backend-data/
+old/data/
+
+.DS_Store
+old/.workbuddy/

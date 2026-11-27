@@ -1,0 +1,17 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+httpx>=0.27,<0.29
+pydantic>=2.7
+pydantic-settings>=2.3
+python-multipart>=0.0.9
+
+# 抖音 a_bogus 签名（提供纯 Python 实现，避免自行逆向）
+f2>=0.0.1.7
+
+# Cookie 铸造（抖音 web 端有 Argus 挑战，需要真实浏览器）
+# 装完还要执行：playwright install chromium
+playwright>=1.40
+
+# 小红书 x-s 签名（PyPI 无包，需从 GitHub 安装）
+# pip install --no-deps "git+https://github.com/Cloxl/xhshow.git"
+# 未安装时自动降级到笔记页 __INITIAL_STATE__ 通道
